@@ -3,7 +3,7 @@ module github.com/hoangtran1411/sql-helper
 go 1.27.0
 
 require (
-	github.com/wailsapp/wails/v3 v3.2.0-nightly.20261103
+	github.com/wailsapp/wails/v3 v3.2.0-nightly.20261123
 	github.com/xuri/excelize/v2 v2.11.1
 )
 
